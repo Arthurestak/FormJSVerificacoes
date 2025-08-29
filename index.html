@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="container">
+        <div class="divForm">
+            <form action="/" method="POST" class="formulario">
+                <ul>
+                    <li>Nenhum campo pode estar vazio.</li>
+                    <li>Usuário só pode conter números e letras e/ou números.</li>
+                    <li>Usuário deve conter entre 3 e 12 caracteres.</li>
+                    <li>Senha deve conter entre 6 e 12 caracteres.</li>
+                </ul>
+                <label>Nome:</label>
+                <input type="text" class="Campo Nome">
+                <label>Sobrenome:</label>
+                <input type="text" class="Campo Sobrenome">
+                <label>CPF:</label>
+                <input type="text" class="Campo Cpf">
+                <label>Usuário:</label>
+                <input type="text" class="Campo Usuario">
+                <label>Senha:</label>
+                <input type="password" class="Campo Senha">
+                <label>Repetir senha:</label>
+                <input type="password" class="Campo Repetir Senha">
+                <button class="botaoEnviar" type="submit">Enviar</button>
+            </form>
+        </div>
+    </section>
+    <script src="./class.js"></script>    
+</body>
+</html>
